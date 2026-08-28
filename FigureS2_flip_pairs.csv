@@ -1,0 +1,17 @@
+database,control_a,control_b,flag_flipped,direction,mu_hr,cal_ci_low,both_noninert
+MIMIC-IV,peg,multivitamin,FLAG_A,break,0.8655,0.5451,False
+MIMIC-IV,peg,thiamine,FLAG_A,break,0.8734,0.5519,False
+MIMIC-IV,peg,acetaminophen,FLAG_A,break,0.8647,0.5447,False
+MIMIC-IV,peg,heparin_sc,FLAG_A,break,0.8666,0.5458,False
+MIMIC-IV,multivitamin,thiamine,FLAG_A,break,0.8813,0.5551,True
+MIMIC-IV,multivitamin,acetaminophen,FLAG_A,break,0.8726,0.5472,True
+MIMIC-IV,multivitamin,heparin_sc,FLAG_A,break,0.8746,0.5484,True
+MIMIC-IV,thiamine,folic,FLAG_A,break,0.8686,0.5524,True
+MIMIC-IV,thiamine,acetaminophen,FLAG_A,break,0.8805,0.5545,True
+MIMIC-IV,thiamine,heparin_sc,FLAG_A,break,0.8825,0.5560,True
+MIMIC-IV,acetaminophen,heparin_sc,FLAG_A,break,0.8737,0.5479,True
+eICU,pantoprazole,thiamine,FLAG_B,restore,0.8106,0.4351,False
+eICU,pantoprazole,folic,FLAG_B,restore,0.8068,0.4403,False
+eICU,pantoprazole,chlorhexidine,FLAG_B,restore,0.8142,0.4311,False
+eICU,thiamine,folic,FLAG_B,restore,0.8113,0.4342,True
+eICU,folic,chlorhexidine,FLAG_B,restore,0.8148,0.4303,False

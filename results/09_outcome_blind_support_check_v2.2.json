@@ -1,0 +1,509 @@
+{
+  "analysis_version": "ccw48_v2.2_outcome_blind_support_check_v2",
+  "grace_h": 48.0,
+  "recent_windows_h": [
+    6.0,
+    12.0,
+    24.0
+  ],
+  "main_w_h": 12.0,
+  "thresholds": {
+    "min_recent_initiators": 50,
+    "min_ess_fraction": 0.3,
+    "max_smd": 0.1,
+    "near_deterministic": 0.01
+  },
+  "databases": {
+    "mimic4": {
+      "database": "mimic4",
+      "analysis_n": 2838,
+      "episode_construction": {
+        "merged_gt1": 38,
+        "fraction_merged": 0.0134
+      },
+      "early_alive_discharge": 914,
+      "grid_dt_h": 6.0,
+      "risk_sets": [
+        {
+          "interval_start_h": 0.0,
+          "n_at_risk": 2834,
+          "n_started_in_interval": 436
+        },
+        {
+          "interval_start_h": 6.0,
+          "n_at_risk": 2365,
+          "n_started_in_interval": 134
+        },
+        {
+          "interval_start_h": 12.0,
+          "n_at_risk": 2139,
+          "n_started_in_interval": 81
+        },
+        {
+          "interval_start_h": 18.0,
+          "n_at_risk": 1853,
+          "n_started_in_interval": 48
+        },
+        {
+          "interval_start_h": 24.0,
+          "n_at_risk": 1592,
+          "n_started_in_interval": 37
+        },
+        {
+          "interval_start_h": 30.0,
+          "n_at_risk": 1427,
+          "n_started_in_interval": 27
+        },
+        {
+          "interval_start_h": 36.0,
+          "n_at_risk": 1292,
+          "n_started_in_interval": 25
+        },
+        {
+          "interval_start_h": 42.0,
+          "n_at_risk": 1128,
+          "n_started_in_interval": 24
+        }
+      ],
+      "propensity": {
+        "risk_rows": 14630,
+        "events": 812,
+        "p01": 0.005,
+        "p05": 0.0065,
+        "median": 0.0322,
+        "p95": 0.1841,
+        "p99": 0.3157,
+        "near_deterministic_lt0.01": 0.12488,
+        "near_deterministic_gt0.99": 0.0
+      },
+      "recent_initiators": {
+        "w6": {
+          "w_h": 6.0,
+          "n_recent_initiators": 24,
+          "n_early_initiators": 772,
+          "n_censored_at_48": 977,
+          "risk_set_n": 1001,
+          "ipcw": {
+            "p_cens_median": 0.9941,
+            "weight_quantiles": {
+              "0": 5.2592,
+              "0.01": 5.4915,
+              "0.5": 17.2342,
+              "0.99": 82.5342,
+              "1": 90.9314
+            },
+            "ess": 14.0,
+            "ess_fraction": 0.5832
+          },
+          "standin_smd_ipcw_weighted": 0.3976,
+          "standin_smd_unweighted": 1.0252,
+          "detail_smd_ge_0.10": {
+            "base_hr": -0.2238,
+            "base_map": 0.1161,
+            "comorbidity_count": 0.3369,
+            "htn": 0.3976,
+            "afib": 0.3666,
+            "ihd": 0.1261,
+            "diabetes": 0.1166,
+            "chronic_pulm": -0.1844,
+            "cancer": 0.1417,
+            "tbi_hemorrhage": -0.1007,
+            "tbi_concussion": -0.1376,
+            "tbi_other_code": -0.1864,
+            "baseline_sedative": 0.1481
+          }
+        },
+        "w12": {
+          "w_h": 12.0,
+          "n_recent_initiators": 49,
+          "n_early_initiators": 747,
+          "n_censored_at_48": 977,
+          "risk_set_n": 1026,
+          "ipcw": {
+            "p_cens_median": 0.9708,
+            "weight_quantiles": {
+              "0": 3.3594,
+              "0.01": 3.5574,
+              "0.5": 12.108,
+              "0.99": 75.0094,
+              "1": 83.2442
+            },
+            "ess": 26.4,
+            "ess_fraction": 0.538
+          },
+          "standin_smd_ipcw_weighted": 0.1808,
+          "standin_smd_unweighted": 0.6643,
+          "detail_smd_ge_0.10": {
+            "comorbidity_count": 0.1508,
+            "htn": 0.1808
+          }
+        },
+        "w24": {
+          "w_h": 24.0,
+          "n_recent_initiators": 112,
+          "n_early_initiators": 684,
+          "n_censored_at_48": 977,
+          "risk_set_n": 1089,
+          "ipcw": {
+            "p_cens_median": 0.929,
+            "weight_quantiles": {
+              "0": 1.9992,
+              "0.01": 2.1979,
+              "0.5": 6.5073,
+              "0.99": 31.4778,
+              "1": 37.7789
+            },
+            "ess": 73.1,
+            "ess_fraction": 0.6523
+          },
+          "standin_smd_ipcw_weighted": 0.1216,
+          "standin_smd_unweighted": 0.5849,
+          "detail_smd_ge_0.10": {
+            "comorbidity_count": 0.114,
+            "htn": 0.1216
+          }
+        }
+      },
+      "tie_counts": {
+        "early_death_before_init": 135,
+        "init_death_tie": 0,
+        "init_discharge_tie": 2,
+        "death_discharge_tie": 0,
+        "init_after_episode_end": 0
+      },
+      "pass_fail": {
+        "recent_initiators_ge_50": false,
+        "ess_fraction_ge_0.30": true,
+        "standin_smd_lt_0.10": false,
+        "near_deterministic_lt_1pct": false
+      },
+      "overall": "FAIL"
+    },
+    "eicu": {
+      "database": "eicu",
+      "analysis_n": 3469,
+      "episode_construction": {
+        "merged_gt1": 86,
+        "fraction_merged": 0.0248
+      },
+      "early_alive_discharge": 1571,
+      "grid_dt_h": 6.0,
+      "risk_sets": [
+        {
+          "interval_start_h": 0.0,
+          "n_at_risk": 3469,
+          "n_started_in_interval": 122
+        },
+        {
+          "interval_start_h": 6.0,
+          "n_at_risk": 3269,
+          "n_started_in_interval": 71
+        },
+        {
+          "interval_start_h": 12.0,
+          "n_at_risk": 3025,
+          "n_started_in_interval": 48
+        },
+        {
+          "interval_start_h": 18.0,
+          "n_at_risk": 2666,
+          "n_started_in_interval": 30
+        },
+        {
+          "interval_start_h": 24.0,
+          "n_at_risk": 2287,
+          "n_started_in_interval": 14
+        },
+        {
+          "interval_start_h": 30.0,
+          "n_at_risk": 2053,
+          "n_started_in_interval": 12
+        },
+        {
+          "interval_start_h": 36.0,
+          "n_at_risk": 1859,
+          "n_started_in_interval": 22
+        },
+        {
+          "interval_start_h": 42.0,
+          "n_at_risk": 1614,
+          "n_started_in_interval": 16
+        }
+      ],
+      "propensity": {
+        "risk_rows": 20242,
+        "events": 335,
+        "p01": 0.005,
+        "p05": 0.005,
+        "median": 0.013,
+        "p95": 0.0425,
+        "p99": 0.056,
+        "near_deterministic_lt0.01": 0.39937,
+        "near_deterministic_gt0.99": 0.0
+      },
+      "recent_initiators": {
+        "w6": {
+          "w_h": 6.0,
+          "n_recent_initiators": 16,
+          "n_early_initiators": 311,
+          "n_censored_at_48": 1394,
+          "risk_set_n": 1410,
+          "ipcw": {
+            "p_cens_median": 0.995,
+            "weight_quantiles": {
+              "0": 8.9467,
+              "0.01": 8.9998,
+              "0.5": 39.6233,
+              "0.99": 168.4655,
+              "1": 182.586
+            },
+            "ess": 9.3,
+            "ess_fraction": 0.5814
+          },
+          "standin_smd_ipcw_weighted": 0.2979,
+          "standin_smd_unweighted": 0.3762,
+          "detail_smd_ge_0.10": {
+            "base_hr": 0.1012,
+            "comorbidity_count": -0.2439,
+            "base_hr__miss": -0.1175,
+            "base_map__miss": -0.1214,
+            "male": -0.1903,
+            "htn": -0.1491,
+            "afib": -0.1298,
+            "chf": -0.1457,
+            "renal": -0.3062,
+            "chronic_pulm": -0.1905,
+            "dementia": -0.1358,
+            "tbi_hemorrhage": 0.108,
+            "tbi_concussion": -0.27,
+            "tbi_other_code": 0.2979,
+            "baseline_vasopressor": -0.2772,
+            "baseline_sedative": -0.5548,
+            "baseline_mechvent": -0.1474,
+            "baseline_icp_monitor": 0.2377
+          }
+        },
+        "w12": {
+          "w_h": 12.0,
+          "n_recent_initiators": 38,
+          "n_early_initiators": 289,
+          "n_censored_at_48": 1394,
+          "risk_set_n": 1432,
+          "ipcw": {
+            "p_cens_median": 0.9861,
+            "weight_quantiles": {
+              "0": 4.0866,
+              "0.01": 4.3137,
+              "0.5": 17.7413,
+              "0.99": 200.0,
+              "1": 200.0
+            },
+            "ess": 12.8,
+            "ess_fraction": 0.3356
+          },
+          "standin_smd_ipcw_weighted": 0.2754,
+          "standin_smd_unweighted": 0.4626,
+          "detail_smd_ge_0.10": {
+            "base_gcs": -0.12,
+            "base_hr": 0.1452,
+            "comorbidity_count": -0.1452,
+            "base_hr__miss": -0.1089,
+            "base_map__miss": -0.1125,
+            "chronic_pulm": -0.1764,
+            "dementia": -0.1259,
+            "tbi_hemorrhage": 0.1367,
+            "tbi_concussion": -0.2498,
+            "tbi_other_code": 0.2754,
+            "baseline_vasopressor": 0.1822,
+            "baseline_icp_monitor": 0.1349
+          }
+        },
+        "w24": {
+          "w_h": 24.0,
+          "n_recent_initiators": 63,
+          "n_early_initiators": 264,
+          "n_censored_at_48": 1394,
+          "risk_set_n": 1457,
+          "ipcw": {
+            "p_cens_median": 0.974,
+            "weight_quantiles": {
+              "0": 2.3062,
+              "0.01": 2.7298,
+              "0.5": 11.9694,
+              "0.99": 142.1911,
+              "1": 200.0
+            },
+            "ess": 20.7,
+            "ess_fraction": 0.3286
+          },
+          "standin_smd_ipcw_weighted": 0.1139,
+          "standin_smd_unweighted": 0.5548,
+          "detail_smd_ge_0.10": {
+            "comorbidity_count": -0.1086,
+            "base_hr__miss": -0.107,
+            "base_map__miss": -0.1105,
+            "chronic_pulm": -0.1733,
+            "baseline_icp_monitor": 0.1139
+          }
+        }
+      },
+      "tie_counts": {
+        "early_death_before_init": 168,
+        "init_death_tie": 0,
+        "init_discharge_tie": 0,
+        "death_discharge_tie": 168,
+        "init_after_episode_end": 0
+      },
+      "pass_fail": {
+        "recent_initiators_ge_50": false,
+        "ess_fraction_ge_0.30": true,
+        "standin_smd_lt_0.10": false,
+        "near_deterministic_lt_1pct": false
+      },
+      "overall": "FAIL"
+    },
+    "mimic3": {
+      "database": "mimic3",
+      "analysis_n": 1205,
+      "episode_construction": {
+        "merged_gt1": 0,
+        "fraction_merged": 0.0
+      },
+      "early_alive_discharge": 468,
+      "grid_dt_h": 24.0,
+      "risk_sets": [
+        {
+          "interval_start_h": 0.0,
+          "n_at_risk": 1201,
+          "n_started_in_interval": 163
+        },
+        {
+          "interval_start_h": 24.0,
+          "n_at_risk": 800,
+          "n_started_in_interval": 93
+        }
+      ],
+      "propensity": {
+        "risk_rows": 2001,
+        "events": 256,
+        "p01": 0.0201,
+        "p05": 0.0313,
+        "median": 0.0973,
+        "p95": 0.3283,
+        "p99": 0.5065,
+        "near_deterministic_lt0.01": 0.0045,
+        "near_deterministic_gt0.99": 0.0
+      },
+      "recent_initiators": {
+        "w6": {
+          "w_h": 6.0,
+          "n_recent_initiators": 23,
+          "n_early_initiators": 232,
+          "n_censored_at_48": 404,
+          "risk_set_n": 427,
+          "ipcw": {
+            "p_cens_median": 0.9803,
+            "weight_quantiles": {
+              "0": 1.6003,
+              "0.01": 1.6288,
+              "0.5": 5.1924,
+              "0.99": 99.0229,
+              "1": 100.9541
+            },
+            "ess": 7.7,
+            "ess_fraction": 0.3339
+          },
+          "standin_smd_ipcw_weighted": 0.2063,
+          "standin_smd_unweighted": 0.6076,
+          "detail_smd_ge_0.10": {
+            "base_gcs__miss": -0.1188,
+            "base_hr__miss": -0.1188,
+            "base_map__miss": -0.1188,
+            "male": 0.1177,
+            "htn": 0.1825,
+            "afib": -0.1196,
+            "chf": 0.106,
+            "cancer": -0.1064,
+            "tbi_hemorrhage": 0.2063,
+            "tbi_concussion": -0.1133,
+            "tbi_other_code": -0.2297
+          }
+        },
+        "w12": {
+          "w_h": 12.0,
+          "n_recent_initiators": 49,
+          "n_early_initiators": 206,
+          "n_censored_at_48": 404,
+          "risk_set_n": 453,
+          "ipcw": {
+            "p_cens_median": 0.9218,
+            "weight_quantiles": {
+              "0": 1.8682,
+              "0.01": 1.8743,
+              "0.5": 6.0762,
+              "0.99": 36.119,
+              "1": 41.0289
+            },
+            "ess": 27.9,
+            "ess_fraction": 0.5688
+          },
+          "standin_smd_ipcw_weighted": 0.1303,
+          "standin_smd_unweighted": 0.4441,
+          "detail_smd_ge_0.10": {
+            "comorbidity_count": 0.1303,
+            "base_gcs__miss": -0.1193,
+            "base_hr__miss": -0.1193,
+            "base_map__miss": -0.1193,
+            "afib": 0.1035,
+            "ihd": 0.1055,
+            "chf": 0.1227
+          }
+        },
+        "w24": {
+          "w_h": 24.0,
+          "n_recent_initiators": 93,
+          "n_early_initiators": 162,
+          "n_censored_at_48": 404,
+          "risk_set_n": 497,
+          "ipcw": {
+            "p_cens_median": 0.8567,
+            "weight_quantiles": {
+              "0": 1.1708,
+              "0.01": 1.3771,
+              "0.5": 4.6679,
+              "0.99": 15.3539,
+              "1": 17.2952
+            },
+            "ess": 69.0,
+            "ess_fraction": 0.7416
+          },
+          "standin_smd_ipcw_weighted": 0.0954,
+          "standin_smd_unweighted": 0.5072,
+          "detail_smd_ge_0.10": {
+            "base_gcs__miss": -0.1175,
+            "base_hr__miss": -0.1175,
+            "base_map__miss": -0.1175
+          }
+        }
+      },
+      "tie_counts": {
+        "early_death_before_init": 77,
+        "init_death_tie": 0,
+        "init_discharge_tie": 0,
+        "death_discharge_tie": 16,
+        "init_after_episode_end": 0
+      },
+      "pass_fail": {
+        "recent_initiators_ge_50": false,
+        "ess_fraction_ge_0.30": true,
+        "standin_smd_lt_0.10": false,
+        "near_deterministic_lt_1pct": true
+      },
+      "overall": "FAIL"
+    }
+  },
+  "scripts": {
+    "09": "b01a185517d8064b62ee5ec9fb5bf240de92f630aa01a76128c3dc56a9564584",
+    "02c": "b14c3da5c25e19039b3b0549f029bf55dc5d533a70c2f505d04f2e1f8740bca9"
+  }
+}

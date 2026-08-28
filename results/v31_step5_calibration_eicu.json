@@ -1,0 +1,112 @@
+{
+  "analysis_version": "ccw48_v3.1_step5_calibration_negctrl_evalue_R6_no_trach",
+  "definitive": true,
+  "database": "eicu",
+  "nc_panel": {
+    "docusate": {
+      "hr": 0.8925171425779311,
+      "n_exposed": 606,
+      "ess_ato": 1924.1
+    },
+    "senna": {
+      "hr": 0.6283626020914388,
+      "n_exposed": 98,
+      "ess_ato": 384.3
+    },
+    "bisacodyl": {
+      "hr": 0.8689025315472892,
+      "n_exposed": 368,
+      "ess_ato": 1252.2
+    },
+    "peg": {
+      "hr": 0.886521170648399,
+      "n_exposed": 163,
+      "ess_ato": 612.7
+    },
+    "ondansetron": {
+      "hr": 0.7518203503892413,
+      "n_exposed": 827,
+      "ess_ato": 2081.6
+    },
+    "metoclopramide": {
+      "hr": 0.9036400193835925,
+      "n_exposed": 111,
+      "ess_ato": 421.2
+    },
+    "famotidine": {
+      "hr": 0.825611087682737,
+      "n_exposed": 579,
+      "ess_ato": 1815.1
+    },
+    "pantoprazole": {
+      "hr": 1.0848289970918916,
+      "n_exposed": 723,
+      "ess_ato": 2191.0
+    },
+    "multivitamin": {
+      "skipped": "exposed<30"
+    },
+    "thiamine": {
+      "hr": 1.009264198881312,
+      "n_exposed": 129,
+      "ess_ato": 490.5
+    },
+    "folic": {
+      "hr": 1.074162130049269,
+      "n_exposed": 165,
+      "ess_ato": 617.4
+    },
+    "acetaminophen": {
+      "hr": 0.7702715529509261,
+      "n_exposed": 932,
+      "ess_ato": 2357.4
+    },
+    "simethicone": {
+      "skipped": "exposed<30"
+    },
+    "chlorhexidine": {
+      "hr": 0.9533679217612224,
+      "n_exposed": 393,
+      "ess_ato": 1125.8
+    },
+    "magnesium": {
+      "hr": 0.6731622114648395,
+      "n_exposed": 664,
+      "ess_ato": 2022.5
+    },
+    "kcl": {
+      "hr": 0.7168184272152068,
+      "n_exposed": 743,
+      "ess_ato": 2171.9
+    },
+    "heparin_sc": {
+      "hr": 0.7078666493518582,
+      "n_exposed": 183,
+      "ess_ato": 670.2
+    }
+  },
+  "n_nc_used": 15,
+  "schuemie_null": {
+    "mu": -0.1758879447001068,
+    "tau": 0.16257807051862455,
+    "n_controls": 15,
+    "converged": true
+  },
+  "calibrated_principal": {
+    "calibrated_hr": 0.8504290422552506,
+    "ci": [
+      0.618370603349681,
+      1.1695729906846906
+    ],
+    "empirical_null_center_hr": 0.8387119601918966,
+    "systematic_bias_sd_hr": 0.16257807051862455
+  },
+  "evalues": {
+    "point": 2.1527432237674198,
+    "closest_null_bound": 1.6520444959445282,
+    "bound_used": 1.1845250015030782,
+    "rare": false
+  },
+  "generated_utc": "2026-08-25T18:22:48.810196+00:00",
+  "elapsed_seconds": 23.122546195983887
+}

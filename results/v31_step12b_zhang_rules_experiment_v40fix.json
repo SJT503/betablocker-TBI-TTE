@@ -1,0 +1,38 @@
+{
+  "analysis_version": "ccw48_v40_step12b_zhang_rules_corrected_estimators",
+  "definitive": true,
+  "cascade": {
+    "fresh_cohort": 2838,
+    "after_tb_first3": 2585,
+    "after_los24h": 1899
+  },
+  "psm": {
+    "pairs": 419,
+    "crude_cox_matched": {
+      "log_hr": 0.023810648693785436,
+      "se": 0.15431412820232396,
+      "hr": 1.0240963855422371,
+      "ci": [
+        0.7568126964527224,
+        1.3857767077592769
+      ],
+      "p": 0.8773733060831614
+    },
+    "multivariable_cox_matched": {
+      "log_hr": -0.027309711184080307,
+      "se": 0.15568997277467533,
+      "hr": 0.9730598273397677,
+      "ci": [
+        0.7171599000841606,
+        1.3202710127426027
+      ],
+      "p": 0.8607568120455301,
+      "engine": "model-based SE (cluster-robust Hessian singular on this subset)"
+    }
+  },
+  "zhang_published_psm_hr": [
+    0.43,
+    0.31,
+    0.6
+  ]
+}

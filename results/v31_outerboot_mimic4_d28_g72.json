@@ -1,0 +1,75 @@
+{
+  "analysis_version": "ccw48_v3.1_outer_bootstrap_within_mi_MP10_locked_ato_and_ccw_contrast",
+  "definitive": true,
+  "generated_utc": "2026-08-25T23:52:33.875360+00:00",
+  "database": "mimic4",
+  "outcome": "d28",
+  "grace_h": 72,
+  "spec": "STATISTICAL_EXECUTION_SPEC_CCW48_v3.1.md (frozen 2026-08-24) + DEV-3 MP",
+  "n": 2838,
+  "B_outer": 1000,
+  "M_within": 10,
+  "workers": 10,
+  "lines": {
+    "A": {
+      "status": "ok",
+      "n_boot": 1000,
+      "point": {
+        "rd": -0.014499153809733656,
+        "rr": 0.19655205302549816,
+        "r0": 0.01804616384532527,
+        "r1": 0.0035470100355916136,
+        "hr": 0.8440029831320958
+      },
+      "hr": {
+        "point": 0.8440029831320958,
+        "ci_low": 0.6365557123589102,
+        "ci_high": 1.0505054679799337
+      },
+      "note": "Line A reports HR only (DEV-1): observed-transition structure lacks untreated support beyond the grace window."
+    },
+    "C": {
+      "status": "ok",
+      "n_boot": 1000,
+      "point": {
+        "rd": 0.053956071014210204,
+        "rr": 1.3404169144977445,
+        "r0": 0.15849840968635698,
+        "r1": 0.2124544807005672
+      },
+      "rd": {
+        "point": 0.053956071014210204,
+        "ci_low": 0.025306240846523755,
+        "ci_high": 0.084882856780711
+      },
+      "rr": {
+        "point": 1.3404169144977445,
+        "ci_low": 1.1488328301174295,
+        "ci_high": 1.5780695400246354
+      }
+    }
+  },
+  "failure_counts": {
+    "A": 0,
+    "C": 0
+  },
+  "failure_types": {
+    "A": {},
+    "C": {}
+  },
+  "diagnostics": {
+    "lineA": {
+      "ps_q": [
+        0.039141204040175584,
+        0.25773940478282015,
+        0.8502762446057973
+      ],
+      "pct_ps001": 0.0,
+      "ess_ato": 1850.9640602718844
+    },
+    "lineC_point_rd": 0.05375494569786987
+  },
+  "pool_restarts": 0,
+  "seed": 20260824,
+  "elapsed_seconds": 11724.11442732811
+}

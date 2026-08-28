@@ -1,0 +1,159 @@
+{
+  "database": "eicu",
+  "controls": [
+    "docusate",
+    "senna",
+    "bisacodyl",
+    "peg",
+    "ondansetron",
+    "metoclopramide",
+    "famotidine",
+    "pantoprazole",
+    "thiamine",
+    "folic",
+    "acetaminophen",
+    "chlorhexidine",
+    "magnesium",
+    "kcl",
+    "heparin_sc"
+  ],
+  "k": 15,
+  "gate_unweighted_mu_absdiff": 4.491755639657313e-08,
+  "gate_unweighted_tau_absdiff": 2.274968718962711e-08,
+  "gate_reproduces_frozen": true,
+  "null_unweighted": {
+    "mu": -0.17588789827272067,
+    "tau": 0.16257804792587213,
+    "se_mu": 0.041977471471720935,
+    "n_controls": 15,
+    "converged": true,
+    "weighted": false,
+    "nll": -5.9648784657587814
+  },
+  "null_random_effects": {
+    "mu": -0.177016874621919,
+    "tau": 0.0,
+    "se_mu": 0.05356191076684986,
+    "n_controls": 15,
+    "converged": true,
+    "weighted": true,
+    "nll": 0.2161408253712403
+  },
+  "tau_obs": 0.16257804792587213,
+  "tau_sys": 0.0,
+  "tau_sys_on_boundary": true,
+  "tau_sys_profile_upper_95": 0.18187212428648583,
+  "tau_used_for_primary": 0.18187212428648583,
+  "mean_se2": 12.782813127296432,
+  "sampling_noise_fraction_of_tau_obs2": 483.61819369821666,
+  "se_boot": {
+    "docusate": 0.17469819030263703,
+    "senna": 13.798645128982686,
+    "bisacodyl": 0.2086972509009148,
+    "peg": 0.5572508543027133,
+    "ondansetron": 0.2198045325279864,
+    "metoclopramide": 0.3628222081459674,
+    "famotidine": 0.15041156304602343,
+    "pantoprazole": 0.15864586099459413,
+    "thiamine": 0.42369080848916263,
+    "folic": 0.40282412478550805,
+    "acetaminophen": 0.14609452528331168,
+    "chlorhexidine": 0.15917703375361789,
+    "magnesium": 0.16276927115380843,
+    "kcl": 0.16201900349170875,
+    "heparin_sc": 0.5348221723362981
+  },
+  "se_model": {
+    "docusate": 0.22292011092461272,
+    "senna": 0.6906377280046313,
+    "bisacodyl": 0.27939787671041294,
+    "peg": 0.5412730152863571,
+    "ondansetron": 0.18836485245019138,
+    "metoclopramide": 0.46071519623294144,
+    "famotidine": 0.2081041572553235,
+    "pantoprazole": 0.20807019536154764,
+    "thiamine": 0.5053478055944851,
+    "folic": 0.43170704294691725,
+    "acetaminophen": 0.20899019330387575,
+    "chlorhexidine": 0.20272126780150795,
+    "magnesium": 0.22129927756347065,
+    "kcl": 0.21707731004477573,
+    "heparin_sc": 0.4624743402167788
+  },
+  "se_boot_over_se_model": {
+    "docusate": 0.7836807077568546,
+    "senna": 19.979570431012068,
+    "bisacodyl": 0.7469536037928551,
+    "peg": 1.0295190016223204,
+    "ondansetron": 1.1669084209120621,
+    "metoclopramide": 0.7875195155545107,
+    "famotidine": 0.7227705829128782,
+    "pantoprazole": 0.7624631712337626,
+    "thiamine": 0.8384142639953445,
+    "folic": 0.9330960227930295,
+    "acetaminophen": 0.6990496681865231,
+    "chlorhexidine": 0.7852014516280261,
+    "magnesium": 0.7355165048251218,
+    "kcl": 0.7463654467539224,
+    "heparin_sc": 1.156436424311903
+  },
+  "convergence_rate": {
+    "docusate": 1.0,
+    "senna": 0.915,
+    "bisacodyl": 1.0,
+    "peg": 1.0,
+    "ondansetron": 0.99,
+    "metoclopramide": 0.965,
+    "famotidine": 1.0,
+    "pantoprazole": 1.0,
+    "thiamine": 1.0,
+    "folic": 0.975,
+    "acetaminophen": 1.0,
+    "chlorhexidine": 0.985,
+    "magnesium": 1.0,
+    "kcl": 1.0,
+    "heparin_sc": 1.0
+  },
+  "fraction_controls_meeting_R1": 1.0,
+  "R1_random_effects_is_primary": true,
+  "R4_direction_ok": true,
+  "calibrated_unweighted": {
+    "calibrated_hr": 0.850429002772054,
+    "ci": [
+      0.41500178002480126,
+      1.7427141847744576
+    ],
+    "half_width_log": 0.717458121867246
+  },
+  "calibrated_random_effects": {
+    "calibrated_hr": 0.8513896591800014,
+    "ci": [
+      0.44619544912727555,
+      1.6245444752437947
+    ],
+    "half_width_log": 0.6461128248847938
+  },
+  "calibrated_random_effects_R2": {
+    "calibrated_hr": 0.8513896591800014,
+    "ci": [
+      0.4037913356645348,
+      1.7951458779215808
+    ],
+    "half_width_log": 0.7459716590029898
+  },
+  "primary_specification": "random_effects_R2",
+  "primary_ci": [
+    0.4037913356645348,
+    1.7951458779215808
+  ],
+  "excludes_benchmark_unweighted": false,
+  "excludes_benchmark_random_effects": false,
+  "benchmark_hr": 0.43,
+  "analysis_version": "ccw48_v3.1_patch16_negctrl_se_random_effects_null",
+  "dryrun": false,
+  "B": 200,
+  "nuisance": "refit",
+  "seed": 20260828,
+  "generated_utc": "2026-08-27T18:02:03.030334+00:00",
+  "elapsed_seconds": 1137.0724651813507
+}

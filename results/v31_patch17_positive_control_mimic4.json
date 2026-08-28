@@ -1,0 +1,131 @@
+{
+  "database": "mimic4",
+  "analysis_version": "ccw48_v3.1_patch17_positive_control_ladder",
+  "dryrun": false,
+  "outcome": "d28",
+  "grace_tv_h": 336.0,
+  "landmark_h": 168.0,
+  "bootstrap_B": 200,
+  "nuisance": "fixed",
+  "seed": 20260828,
+  "gate": {
+    "ok": true,
+    "reasons": [],
+    "n_ever": 148,
+    "n_exposed_rung1": 148,
+    "n_exposed_rung2": 108,
+    "n_exposed_rung3": 35,
+    "n_at_risk_landmark": 437,
+    "median_trach_h": 235.55833333333334,
+    "trach_h_percentiles": {
+      "p10": 105.90166666666669,
+      "p25": 161.883125,
+      "p50": 235.55833333333334,
+      "p75": 351.65833333333336,
+      "p90": 467.6484166666667
+    },
+    "n_analysis": 2838
+  },
+  "audit": [
+    {
+      "source": "procedures_icd",
+      "rows": 2296,
+      "distinct_stays": 2278
+    },
+    {
+      "source": "procedureevents",
+      "rows": 680,
+      "distinct_stays": 649
+    }
+  ],
+  "rungs": {
+    "rung1_naive_everuser": {
+      "rung": "rung1_naive_everuser",
+      "ok": true,
+      "design_note": "ever-tracheostomy assigned at ICU admission; immortal time deliberately mis-allocated to the exposed arm; cell time axis = follow-up time",
+      "n": 2838,
+      "n_exposed": 148,
+      "n_periods": 112,
+      "grace_or_landmark_h": 48.0,
+      "log_hr": -2.0088403922436813,
+      "hr": 0.134144139096667,
+      "se_boot": 0.758865621958214,
+      "se_model": 0.4537617544461327,
+      "se_boot_over_se_model": 1.6723877993739136,
+      "ci": [
+        0.030312664594201684,
+        0.5936347165411525
+      ],
+      "bootstrap_B": 200,
+      "bootstrap_ok": 200,
+      "conv_rate": 1.0,
+      "nuisance": "fixed",
+      "elapsed_seconds": 3.708422899246216
+    },
+    "rung2_time_varying": {
+      "rung": "rung2_time_varying",
+      "ok": true,
+      "design_note": "tracheostomy at its real timestamp, time-varying, eligibility window 336 h; pre-procedure person-time allocated to the unexposed arm; locked eng.build_lineA verbatim, cell time axis = initiation time",
+      "n": 2838,
+      "n_exposed": 108,
+      "n_periods": 43,
+      "grace_or_landmark_h": 336.0,
+      "log_hr": 0.19990715756274913,
+      "hr": 1.2212893654151482,
+      "se_boot": 29.90210200179753,
+      "se_model": 1.696836490458703,
+      "se_boot_over_se_model": 17.622264826302825,
+      "ci": [
+        4.306289333733641e-26,
+        3.4636495564568352e+25
+      ],
+      "bootstrap_B": 200,
+      "bootstrap_ok": 197,
+      "conv_rate": 0.985,
+      "nuisance": "fixed",
+      "elapsed_seconds": 0.9797952175140381
+    },
+    "rung3_landmark_weighted": {
+      "rung": "rung3_landmark_weighted",
+      "ok": true,
+      "design_note": "landmark at 168 h; restricted to patients alive and still in the index episode at the landmark; arm fixed at the landmark; follow-up starts there; cell time axis = follow-up time",
+      "n": 437,
+      "n_exposed": 35,
+      "n_periods": 84,
+      "grace_or_landmark_h": 168.0,
+      "log_hr": -12.186583605797349,
+      "hr": 5.098400954160438e-06,
+      "se_boot": 0.1644693766700514,
+      "se_model": 142.33258368264862,
+      "se_boot_over_se_model": 0.0011555286387322245,
+      "ci": [
+        3.6934940141237972e-06,
+        7.037697148008108e-06
+      ],
+      "bootstrap_B": 200,
+      "bootstrap_ok": 200,
+      "conv_rate": 1.0,
+      "nuisance": "fixed",
+      "elapsed_seconds": 2.6521496772766113
+    }
+  },
+  "rules": {
+    "verdict": "FAIL",
+    "P1_direction": false,
+    "P1b_monotonic": false,
+    "P2_magnitude": true,
+    "hr_ladder": [
+      0.134144139096667,
+      1.2212893654151482,
+      5.098400954160438e-06
+    ],
+    "hr_ratio_best_correction_over_rung1": 9.104306558895296,
+    "magnitude_floor": 2.0,
+    "historical_prior_context_only": [
+      0.03,
+      0.08,
+      0.14
+    ]
+  },
+  "generated_utc": "2026-08-27T17:23:27.740706+00:00"
+}

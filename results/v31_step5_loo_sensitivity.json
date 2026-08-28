@@ -1,0 +1,28 @@
+{
+ "mimic4": {
+  "full": {
+   "mu_hr": 0.842,
+   "tau": 0.272
+  },
+  "drop_metoclopramide": {
+   "mu_hr": 0.795,
+   "tau": 0.16,
+   "n": 15
+  },
+  "calibrated_hr_full": 1.041,
+  "calibrated_hr_drop_mcp": 1.103
+ },
+ "eicu": {
+  "full": {
+   "mu_hr": 0.839,
+   "tau": 0.163
+  },
+  "drop_metoclopramide": {
+   "mu_hr": 0.834,
+   "tau": 0.167,
+   "n": 14
+  },
+  "calibrated_hr_full": 0.85,
+  "calibrated_hr_drop_mcp": 0.855
+ }
+}

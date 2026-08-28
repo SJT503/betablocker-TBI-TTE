@@ -1,0 +1,1028 @@
+{
+  "analysis_version": "ccw48_v2.2_sequential_trials_support_check_v1",
+  "grace_h": 48.0,
+  "thresholds": {
+    "min_at_risk": 100,
+    "min_started": 10,
+    "min_not_started": 50,
+    "max_smd": 0.1,
+    "near_deterministic": 0.01,
+    "max_iptw_weight_p99": 20.0,
+    "min_ess_fraction": 0.3
+  },
+  "databases": {
+    "mimic4": {
+      "database": "mimic4",
+      "analysis_n": 2838,
+      "decision_dt_h": 6.0,
+      "trials": [
+        {
+          "t_h": 0.0,
+          "dt_h": 6.0,
+          "n_at_risk": 2834,
+          "n_started": 436,
+          "n_not_started": 2398,
+          "n_start_later_48h": 376,
+          "start_rate": 0.1538,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.0053,
+            "p05": 0.0122,
+            "median": 0.1077,
+            "p95": 0.4716,
+            "p99": 0.6286,
+            "near_deterministic": 0.03423
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 1.2954,
+              "0.01": 1.4528,
+              "0.5": 3.7825,
+              "0.99": 54.0209,
+              "1": 200.0
+            },
+            "ess": 85.9,
+            "ess_fraction": 0.1971
+          },
+          "smd_unweighted": 0.9279,
+          "smd_iptw_weighted": 0.2515,
+          "detail_smd_ge_0.10": {
+            "base_gcs": -0.1658,
+            "tbi_hemorrhage": 0.1645,
+            "tbi_concussion": -0.1245,
+            "baseline_vasopressor": 0.2515
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": false
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 6.0,
+          "dt_h": 6.0,
+          "n_at_risk": 2365,
+          "n_started": 134,
+          "n_not_started": 2231,
+          "n_start_later_48h": 242,
+          "start_rate": 0.0567,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0333,
+            "p95": 0.1869,
+            "p99": 0.312,
+            "near_deterministic": 0.16321
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 2.46,
+              "0.01": 2.7911,
+              "0.5": 9.4001,
+              "0.99": 109.2525,
+              "1": 137.7533
+            },
+            "ess": 47.5,
+            "ess_fraction": 0.3548
+          },
+          "smd_unweighted": 0.9011,
+          "smd_iptw_weighted": 0.2525,
+          "detail_smd_ge_0.10": {
+            "base_hr": 0.1896,
+            "male": 0.2525,
+            "chronic_pulm": -0.1454,
+            "dementia": -0.1364,
+            "tbi_concussion": -0.1373
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 12.0,
+          "dt_h": 6.0,
+          "n_at_risk": 2139,
+          "n_started": 81,
+          "n_not_started": 2058,
+          "n_start_later_48h": 161,
+          "start_rate": 0.0379,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0214,
+            "p95": 0.1341,
+            "p99": 0.2258,
+            "near_deterministic": 0.24778
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 2.7414,
+              "0.01": 2.9066,
+              "0.5": 17.7434,
+              "0.99": 113.1694,
+              "1": 171.1079
+            },
+            "ess": 37.5,
+            "ess_fraction": 0.4626
+          },
+          "smd_unweighted": 0.8222,
+          "smd_iptw_weighted": 0.2629,
+          "detail_smd_ge_0.10": {
+            "base_gcs": -0.2547,
+            "base_hr": 0.2084,
+            "base_map": 0.2363,
+            "comorbidity_count": 0.1846,
+            "ihd": 0.2047,
+            "chf": 0.1744,
+            "diabetes": 0.1011,
+            "chronic_pulm": 0.1112,
+            "tbi_hemorrhage": -0.1692,
+            "tbi_concussion": 0.2629,
+            "tbi_other_code": -0.2367,
+            "baseline_vasopressor": 0.1117,
+            "baseline_mechvent": 0.2216
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 18.0,
+          "dt_h": 6.0,
+          "n_at_risk": 1853,
+          "n_started": 48,
+          "n_not_started": 1805,
+          "n_start_later_48h": 113,
+          "start_rate": 0.0259,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0114,
+            "p95": 0.1093,
+            "p99": 0.2175,
+            "near_deterministic": 0.45656
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 2.4011,
+              "0.01": 2.7219,
+              "0.5": 17.4069,
+              "0.99": 198.0665,
+              "1": 200.0
+            },
+            "ess": 16.9,
+            "ess_fraction": 0.353
+          },
+          "smd_unweighted": 0.9987,
+          "smd_iptw_weighted": 0.4661,
+          "detail_smd_ge_0.10": {
+            "base_gcs": -0.2316,
+            "base_map": 0.1657,
+            "comorbidity_count": 0.4661,
+            "htn": 0.3332,
+            "afib": 0.1951,
+            "chf": 0.1714,
+            "diabetes": 0.4019,
+            "renal": 0.4601,
+            "dementia": 0.1505,
+            "tbi_hemorrhage": 0.1987,
+            "tbi_concussion": -0.2432,
+            "baseline_vasopressor": -0.1518,
+            "baseline_mechvent": 0.2491
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 24.0,
+          "dt_h": 6.0,
+          "n_at_risk": 1592,
+          "n_started": 37,
+          "n_not_started": 1555,
+          "n_start_later_48h": 76,
+          "start_rate": 0.0232,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0144,
+            "p95": 0.0768,
+            "p99": 0.1341,
+            "near_deterministic": 0.32663
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 4.1259,
+              "0.01": 4.8791,
+              "0.5": 29.9564,
+              "0.99": 116.8829,
+              "1": 120.5285
+            },
+            "ess": 23.6,
+            "ess_fraction": 0.637
+          },
+          "smd_unweighted": 0.7544,
+          "smd_iptw_weighted": 0.3471,
+          "detail_smd_ge_0.10": {
+            "comorbidity_count": 0.2461,
+            "htn": 0.2172,
+            "afib": 0.1529,
+            "chf": 0.1312,
+            "diabetes": 0.1702,
+            "chronic_pulm": -0.105,
+            "dementia": 0.2435,
+            "tbi_hemorrhage": 0.3471,
+            "tbi_concussion": -0.2187,
+            "tbi_other_code": -0.1503
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 30.0,
+          "dt_h": 6.0,
+          "n_at_risk": 1427,
+          "n_started": 27,
+          "n_not_started": 1400,
+          "n_start_later_48h": 49,
+          "start_rate": 0.0189,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0086,
+            "p95": 0.0757,
+            "p99": 0.1607,
+            "near_deterministic": 0.548
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 3.308,
+              "0.01": 3.5495,
+              "0.5": 16.759,
+              "0.99": 185.6209,
+              "1": 200.0
+            },
+            "ess": 12.3,
+            "ess_fraction": 0.4546
+          },
+          "smd_unweighted": 0.8095,
+          "smd_iptw_weighted": 0.6049,
+          "detail_smd_ge_0.10": {
+            "base_gcs": -0.4269,
+            "afib": -0.1123,
+            "ihd": 0.2432,
+            "chf": 0.203,
+            "renal": -0.261,
+            "cancer": -0.2969,
+            "dementia": -0.2018,
+            "tbi_concussion": -0.1931,
+            "tbi_other_code": -0.3506,
+            "baseline_sedative": 0.6049,
+            "baseline_mechvent": 0.4279
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 36.0,
+          "dt_h": 6.0,
+          "n_at_risk": 1292,
+          "n_started": 25,
+          "n_not_started": 1267,
+          "n_start_later_48h": 24,
+          "start_rate": 0.0193,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0111,
+            "p95": 0.0625,
+            "p99": 0.1376,
+            "near_deterministic": 0.45046
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 3.9632,
+              "0.01": 4.0102,
+              "0.5": 23.07,
+              "0.99": 188.2858,
+              "1": 195.0153
+            },
+            "ess": 12.9,
+            "ess_fraction": 0.5141
+          },
+          "smd_unweighted": 0.6299,
+          "smd_iptw_weighted": 0.3604,
+          "detail_smd_ge_0.10": {
+            "base_gcs": 0.2558,
+            "base_hr": 0.1328,
+            "male": -0.118,
+            "htn": 0.2166,
+            "diabetes": 0.1919,
+            "renal": -0.1694,
+            "chronic_pulm": 0.2098,
+            "cancer": -0.3074,
+            "tbi_hemorrhage": 0.3604,
+            "tbi_concussion": -0.1572,
+            "tbi_other_code": -0.2315,
+            "baseline_vasopressor": -0.3112,
+            "baseline_sedative": -0.2002,
+            "baseline_mechvent": -0.2585
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 42.0,
+          "dt_h": 6.0,
+          "n_at_risk": 1128,
+          "n_started": 24,
+          "n_not_started": 1104,
+          "n_start_later_48h": 0,
+          "start_rate": 0.0213,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.005,
+            "p95": 0.0907,
+            "p99": 0.1646,
+            "near_deterministic": 0.59929
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 5.0343,
+              "0.01": 5.471,
+              "0.5": 19.4299,
+              "0.99": 91.4476,
+              "1": 101.2257
+            },
+            "ess": 13.9,
+            "ess_fraction": 0.5792
+          },
+          "smd_unweighted": 1.0699,
+          "smd_iptw_weighted": 0.6182,
+          "detail_smd_ge_0.10": {
+            "base_gcs": 0.1071,
+            "base_hr": -0.318,
+            "base_map": 0.1243,
+            "comorbidity_count": 0.5197,
+            "htn": 0.5709,
+            "afib": 0.6182,
+            "ihd": 0.1892,
+            "chf": 0.1313,
+            "diabetes": 0.1963,
+            "chronic_pulm": -0.2686,
+            "cancer": 0.2851,
+            "tbi_hemorrhage": -0.1173,
+            "tbi_concussion": -0.1903,
+            "tbi_other_code": -0.27,
+            "baseline_vasopressor": -0.1539,
+            "baseline_sedative": 0.2281
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        }
+      ],
+      "overall": "FAIL"
+    },
+    "eicu": {
+      "database": "eicu",
+      "analysis_n": 3469,
+      "decision_dt_h": 6.0,
+      "trials": [
+        {
+          "t_h": 0.0,
+          "dt_h": 6.0,
+          "n_at_risk": 3469,
+          "n_started": 122,
+          "n_not_started": 3347,
+          "n_start_later_48h": 213,
+          "start_rate": 0.0352,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0286,
+            "p95": 0.0882,
+            "p99": 0.1242,
+            "near_deterministic": 0.16777
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 4.5571,
+              "0.01": 5.3386,
+              "0.5": 18.9161,
+              "0.99": 133.4155,
+              "1": 138.7329
+            },
+            "ess": 66.9,
+            "ess_fraction": 0.5483
+          },
+          "smd_unweighted": 0.4335,
+          "smd_iptw_weighted": 0.0931,
+          "detail_smd_ge_0.10": {
+            "base_gcs__miss": -0.1105,
+            "renal": -0.1093,
+            "baseline_vasopressor": -0.2775,
+            "baseline_icp_monitor": -0.186
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": true,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 6.0,
+          "dt_h": 6.0,
+          "n_at_risk": 3269,
+          "n_started": 71,
+          "n_not_started": 3198,
+          "n_start_later_48h": 142,
+          "start_rate": 0.0217,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.016,
+            "p95": 0.0602,
+            "p99": 0.0975,
+            "near_deterministic": 0.33802
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 5.9834,
+              "0.01": 8.5585,
+              "0.5": 26.5602,
+              "0.99": 112.5795,
+              "1": 115.4646
+            },
+            "ess": 48.1,
+            "ess_fraction": 0.6777
+          },
+          "smd_unweighted": 0.2729,
+          "smd_iptw_weighted": 0.1458,
+          "detail_smd_ge_0.10": {
+            "male": -0.1443,
+            "ihd": 0.1458,
+            "chronic_pulm": -0.1051,
+            "tbi_concussion": -0.3501,
+            "baseline_vasopressor": -0.2779,
+            "baseline_sedative": -0.1766,
+            "baseline_icp_monitor": -0.2908
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 12.0,
+          "dt_h": 6.0,
+          "n_at_risk": 3025,
+          "n_started": 48,
+          "n_not_started": 2977,
+          "n_start_later_48h": 94,
+          "start_rate": 0.0159,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0112,
+            "p95": 0.0429,
+            "p99": 0.0701,
+            "near_deterministic": 0.45355
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 12.2529,
+              "0.01": 14.1323,
+              "0.5": 43.4438,
+              "0.99": 191.3214,
+              "1": 200.0
+            },
+            "ess": 30.4,
+            "ess_fraction": 0.6341
+          },
+          "smd_unweighted": 0.3294,
+          "smd_iptw_weighted": 0.1656,
+          "detail_smd_ge_0.10": {
+            "base_gcs": 0.1402,
+            "base_hr__miss": -0.1419,
+            "base_map__miss": -0.1466,
+            "male": -0.1713,
+            "htn": 0.1656,
+            "renal": -0.1433,
+            "chronic_pulm": -0.1244,
+            "cancer": -0.1034,
+            "dementia": -0.2067,
+            "tbi_hemorrhage": -0.1287,
+            "baseline_vasopressor": -0.1166,
+            "baseline_sedative": -0.109
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 18.0,
+          "dt_h": 6.0,
+          "n_at_risk": 2666,
+          "n_started": 30,
+          "n_not_started": 2636,
+          "n_start_later_48h": 64,
+          "start_rate": 0.0113,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0057,
+            "p95": 0.0419,
+            "p99": 0.0769,
+            "near_deterministic": 0.64666
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 7.1071,
+              "0.01": 7.732,
+              "0.5": 36.8358,
+              "0.99": 197.2786,
+              "1": 200.0
+            },
+            "ess": 16.2,
+            "ess_fraction": 0.5398
+          },
+          "smd_unweighted": 0.3026,
+          "smd_iptw_weighted": 0.1558,
+          "detail_smd_ge_0.10": {
+            "base_gcs": 0.1448,
+            "comorbidity_count": -0.242,
+            "base_gcs__miss": -0.128,
+            "base_hr__miss": -0.135,
+            "base_map__miss": -0.1406,
+            "afib": -0.3373,
+            "ihd": -0.2343,
+            "diabetes": -0.3532,
+            "renal": -0.2159,
+            "tbi_concussion": -0.2297,
+            "baseline_vasopressor": -0.2925,
+            "baseline_sedative": -0.159,
+            "baseline_mechvent": 0.1558,
+            "baseline_icp_monitor": -0.3182
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 24.0,
+          "dt_h": 6.0,
+          "n_at_risk": 2287,
+          "n_started": 14,
+          "n_not_started": 2273,
+          "n_start_later_48h": 50,
+          "start_rate": 0.0061,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.005,
+            "p95": 0.0267,
+            "p99": 0.0628,
+            "near_deterministic": 0.79668
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 6.3732,
+              "0.01": 7.7972,
+              "0.5": 39.5815,
+              "0.99": 187.1009,
+              "1": 200.0
+            },
+            "ess": 8.3,
+            "ess_fraction": 0.5938
+          },
+          "smd_unweighted": 0.7915,
+          "smd_iptw_weighted": 0.5913,
+          "detail_smd_ge_0.10": {
+            "base_gcs": 0.5913,
+            "base_hr": -0.2021,
+            "base_map": 0.515,
+            "comorbidity_count": -0.1145,
+            "base_gcs__miss": -0.633,
+            "base_hr__miss": -0.1395,
+            "base_map__miss": -0.1427,
+            "male": 0.2864,
+            "htn": 0.3003,
+            "ihd": -0.244,
+            "chf": -0.1739,
+            "diabetes": -0.356,
+            "renal": -0.3629,
+            "chronic_pulm": -0.2051,
+            "dementia": -0.196,
+            "tbi_hemorrhage": 0.2533,
+            "baseline_vasopressor": -0.3043,
+            "baseline_sedative": -0.619,
+            "baseline_mechvent": -0.2872,
+            "baseline_icp_monitor": -0.3418
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 30.0,
+          "dt_h": 6.0,
+          "n_at_risk": 2053,
+          "n_started": 12,
+          "n_not_started": 2041,
+          "n_start_later_48h": 38,
+          "start_rate": 0.0058,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.005,
+            "p95": 0.0322,
+            "p99": 0.0726,
+            "near_deterministic": 0.85046
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 8.6869,
+              "0.01": 8.8917,
+              "0.5": 36.7137,
+              "0.99": 116.2299,
+              "1": 120.2951
+            },
+            "ess": 8.2,
+            "ess_fraction": 0.6856
+          },
+          "smd_unweighted": 0.5976,
+          "smd_iptw_weighted": 0.6579,
+          "detail_smd_ge_0.10": {
+            "base_gcs": 0.6579,
+            "base_map": 0.4311,
+            "base_gcs__miss": -0.6284,
+            "base_hr__miss": -0.1293,
+            "base_map__miss": -0.1331,
+            "male": -0.1865,
+            "htn": 0.1362,
+            "afib": -0.1168,
+            "ihd": -0.2518,
+            "chf": -0.1781,
+            "diabetes": 0.2224,
+            "renal": -0.368,
+            "chronic_pulm": -0.2143,
+            "dementia": 0.2141,
+            "tbi_hemorrhage": 0.5435,
+            "tbi_concussion": -0.3384,
+            "baseline_vasopressor": -0.3083,
+            "baseline_mechvent": -0.1262,
+            "baseline_icp_monitor": -0.3619
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 36.0,
+          "dt_h": 6.0,
+          "n_at_risk": 1859,
+          "n_started": 22,
+          "n_not_started": 1837,
+          "n_start_later_48h": 16,
+          "start_rate": 0.0118,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.0053,
+            "p95": 0.0419,
+            "p99": 0.1108,
+            "near_deterministic": 0.62776
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 4.886,
+              "0.01": 5.3452,
+              "0.5": 27.5636,
+              "0.99": 197.061,
+              "1": 200.0
+            },
+            "ess": 9.9,
+            "ess_fraction": 0.4505
+          },
+          "smd_unweighted": 0.4593,
+          "smd_iptw_weighted": 0.4541,
+          "detail_smd_ge_0.10": {
+            "base_hr": 0.1492,
+            "comorbidity_count": -0.2558,
+            "base_gcs__miss": -0.6361,
+            "base_hr__miss": -0.1319,
+            "base_map__miss": -0.136,
+            "male": 0.3093,
+            "ihd": -0.2586,
+            "chf": -0.1084,
+            "diabetes": -0.3603,
+            "renal": -0.1178,
+            "chronic_pulm": -0.2205,
+            "dementia": -0.1904,
+            "tbi_hemorrhage": 0.2373,
+            "tbi_concussion": -0.3341,
+            "tbi_other_code": 0.3835,
+            "baseline_vasopressor": 0.4541,
+            "baseline_mechvent": 0.1994,
+            "baseline_icp_monitor": -0.3819
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 42.0,
+          "dt_h": 6.0,
+          "n_at_risk": 1614,
+          "n_started": 16,
+          "n_not_started": 1598,
+          "n_start_later_48h": 0,
+          "start_rate": 0.0099,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.005,
+            "median": 0.005,
+            "p95": 0.0409,
+            "p99": 0.0586,
+            "near_deterministic": 0.65242
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 9.1171,
+              "0.01": 9.1537,
+              "0.5": 43.569,
+              "0.99": 185.4928,
+              "1": 198.1219
+            },
+            "ess": 9.4,
+            "ess_fraction": 0.589
+          },
+          "smd_unweighted": 0.3845,
+          "smd_iptw_weighted": 0.4015,
+          "detail_smd_ge_0.10": {
+            "base_gcs": 0.105,
+            "base_hr": 0.1785,
+            "comorbidity_count": -0.3247,
+            "base_gcs__miss": 0.1142,
+            "base_hr__miss": -0.1417,
+            "base_map__miss": -0.1461,
+            "male": -0.3053,
+            "htn": -0.241,
+            "afib": -0.1947,
+            "ihd": -0.1132,
+            "chf": -0.1847,
+            "renal": -0.383,
+            "chronic_pulm": -0.2258,
+            "dementia": -0.1882,
+            "tbi_hemorrhage": 0.1191,
+            "tbi_concussion": -0.3421,
+            "tbi_other_code": 0.383,
+            "baseline_vasopressor": -0.3298,
+            "baseline_sedative": -0.6921,
+            "baseline_mechvent": -0.2324,
+            "baseline_icp_monitor": 0.4015
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        }
+      ],
+      "overall": "FAIL"
+    },
+    "mimic3": {
+      "database": "mimic3",
+      "analysis_n": 1205,
+      "decision_dt_h": 24.0,
+      "trials": [
+        {
+          "t_h": 0.0,
+          "dt_h": 24.0,
+          "n_at_risk": 1201,
+          "n_started": 163,
+          "n_not_started": 1038,
+          "n_start_later_48h": 93,
+          "start_rate": 0.1357,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.0116,
+            "p05": 0.0244,
+            "median": 0.0989,
+            "p95": 0.3563,
+            "p99": 0.5551,
+            "near_deterministic": 0.00749
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 1.5297,
+              "0.01": 1.6468,
+              "0.5": 4.7891,
+              "0.99": 31.2399,
+              "1": 38.6223
+            },
+            "ess": 97.4,
+            "ess_fraction": 0.5977
+          },
+          "smd_unweighted": 0.7357,
+          "smd_iptw_weighted": 0.1055,
+          "detail_smd_ge_0.10": {
+            "comorbidity_count": 0.1055,
+            "baseline_vasopressor": -0.1296
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": true,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        },
+        {
+          "t_h": 24.0,
+          "dt_h": 24.0,
+          "n_at_risk": 800,
+          "n_started": 93,
+          "n_not_started": 707,
+          "n_start_later_48h": 0,
+          "start_rate": 0.1163,
+          "propensity": {
+            "fitted": true,
+            "p01": 0.005,
+            "p05": 0.0236,
+            "median": 0.0871,
+            "p95": 0.3348,
+            "p99": 0.4775,
+            "near_deterministic": 0.01625
+          },
+          "iptw": {
+            "weight_quantiles": {
+              "0": 1.7312,
+              "0.01": 1.7434,
+              "0.5": 7.0805,
+              "0.99": 25.1204,
+              "1": 30.2369
+            },
+            "ess": 64.2,
+            "ess_fraction": 0.6899
+          },
+          "smd_unweighted": 0.6381,
+          "smd_iptw_weighted": 0.1739,
+          "detail_smd_ge_0.10": {
+            "base_map": 0.1172,
+            "comorbidity_count": 0.1677,
+            "base_gcs__miss": -0.1593,
+            "base_hr__miss": -0.1593,
+            "base_map__miss": -0.1593,
+            "male": -0.1193,
+            "ihd": 0.1075,
+            "chf": 0.1739
+          },
+          "pass_fail": {
+            "at_risk_ge_100": true,
+            "started_ge_10": true,
+            "not_started_ge_50": true,
+            "iptw_weighted_smd_lt_0.10": false,
+            "near_deterministic_lt_1pct": false,
+            "iptw_weight_p99_le_20": false,
+            "ess_fraction_ge_0.30": true
+          },
+          "overall": "FAIL"
+        }
+      ],
+      "overall": "FAIL"
+    }
+  },
+  "scripts": {
+    "10": "ebb0e3c2f6ce87af469b73b386623faccfa4cacb72fb49125d36f87f6cb01d27",
+    "02c": "b14c3da5c25e19039b3b0549f029bf55dc5d533a70c2f505d04f2e1f8740bca9"
+  }
+}
